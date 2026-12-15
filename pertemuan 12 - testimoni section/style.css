@@ -1,0 +1,77 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  display: flex;
+  text-align: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.testimonials-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  /* align-items: center; */
+  height: auto;
+  overflow: hidden;
+}
+
+.testimonial {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 40px;
+  margin: 10px;
+  width: 500px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+  transform: scale(1);
+  box-sizing: border-box;
+  display: flex; /* Tambahkan Flexbox untuk konten di dalamnya */
+  flex-direction: column; /* Konten diatur secara vertikal */
+  justify-content: space-between; /* Agar konten dalam kartu terlihat rapi */
+}
+
+.testimonial img {
+  max-width: 100%; /* Agar gambar tidak lebih besar dari container */
+  height: auto; /* Pertahankan rasio aspek */
+  border-radius: 50%; /* Agar gambar berbentuk lingkaran */
+  object-fit: cover; /* Sesuaikan isi gambar tanpa merusak rasio */
+  width: 100px; /* Tentukan lebar tetap untuk konsistensi */
+  height: 100px; /* Tentukan tinggi tetap untuk konsistensi */
+  margin-bottom: 15px; /* Jarak antara gambar dan teks */
+}
+
+.testimonial:hover {
+  transform: scale(1.2);
+}
+
+.testimonial-content {
+  padding: 10px;
+}
+
+cite {
+  font-style: italic;
+}
+
+.testimonial:nth-child(1) {
+  animation: slide-in 1s 0.5s both;
+}
+
+.testimonial:nth-child(2) {
+  animation: slide-in 1s 1s both;
+}
+
+.testimonial:nth-child(3) {
+  animation: slide-in 1s 1.5s both;
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}

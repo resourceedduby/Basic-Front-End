@@ -1,0 +1,45 @@
+/* Selector ID */
+#judul {
+  font-family: Arial;
+}
+
+/* Selector Class */
+.card {
+  width: 300px;
+  background-color: #fa8d8d;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+/* Gambar */
+img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Nama */
+.nama {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* Deskripsi */
+.deskripsi {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+/* Tombol */
+.tombol {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: green;
+  color: white;
+  border: none;
+  cursor: pointer;
+}

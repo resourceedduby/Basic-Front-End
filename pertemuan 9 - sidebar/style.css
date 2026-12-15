@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+.hamburger {
+  font-size: 2rem;
+  cursor: pointer;
+  padding: 1rem;
+  position: absolute;
+}
+
+.sidebar {
+  background-color: burlywood;
+  width: 250px;
+  height: 100vh;
+  top: 0;
+  left: -250px;
+  padding: 2rem;
+  position: fixed;
+  transition: 0.4s;
+}
+
+.close-btn {
+  font-size: 2rem;
+  cursor: pointer;
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  color: rgb(255, 255, 255);
+}
+
+.logo {
+  border-bottom: 2px solid white;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar-list a {
+  color: white;
+  margin-bottom: 2rem;
+  font-weight: bold;
+}
+.sidebar-list li {
+  margin-bottom: 2rem;
+  list-style: none;
+}
+
+.sidebar.open {
+  left: 0;
+}

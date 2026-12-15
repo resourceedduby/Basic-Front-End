@@ -1,0 +1,147 @@
+<!-- Eksternal CSS, Inline CSS,
+    Internal CSS, CSS Selector. background, font,
+    width, height, text, align,
+    , padding, display -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Card Menu</title>
+
+    <style>
+      /* * : universal selector */
+      * {
+        /* Ukuran width dan height sudah termasuk padding dan border, sehingga lebih mudah mengatur layout. */
+        box-sizing: border-box;
+        /* Menghapus margin bawaan browser agar kita dapat mengatur jarak sendiri. */
+        margin: 0;
+        /* Menghapus padding bawaan browser agar tampilan lebih konsisten, karena kalau tidak dihapus ukurannya bisa berbeda-beda di setiap jenis browser */
+        padding: 0;
+      }
+
+      body {
+        background-color: #dcdcdc;
+        font-family: "Montserrat", sans-serif;
+      }
+
+      .container {
+        display: flex;
+      }
+
+      .card {
+        background-color: whitesmoke;
+        width: 33.3%;
+        margin: 2rem;
+      }
+
+      .card-title {
+        font-size: 2rem;
+        padding: 2rem;
+        text-align: center;
+      }
+
+      .card-image {
+        width: 100%;
+        height: 200px;
+        background-color: #ddd;
+        /* display: flex = elemen di dalamnya akan tersusun berdampingan (horizontal) secara otomatis. */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+      }
+
+      .card-image img {
+        width: 100%;
+      }
+
+      .card-description {
+        padding: 2rem;
+        text-align: justify;
+      }
+
+      .purchase {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        border-top: 1px solid #ddd;
+        cursor: pointer;
+        transition: 0.4s;
+        font-size: 2rem;
+      }
+
+      .purchase:hover {
+        background-color: rgb(82, 250, 93);
+      }
+
+      a {
+        color: black;
+        text-decoration: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h3 class="card-title">Rawon</h3>
+        <div class="card-image">
+          <img src="images/rawon.jpg" alt="Rawon" />
+        </div>
+        <div class="card-description">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi ab
+            corporis illo distinctio veniam assumenda accusamus, nihil, deserunt
+            facilis minima, laborum obcaecati. Beatae dolorum, odit at ut
+            suscipit minima alias.
+          </p>
+        </div>
+
+        <a href="#">
+          <div class="purchase">Beli</div>
+        </a>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Soto</h3>
+        <div class="card-image">
+          <img src="images/soto.jpg" alt="Rawon" />
+        </div>
+        <div class="card-description">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi ab
+            corporis illo distinctio veniam assumenda accusamus, nihil, deserunt
+            facilis minima, laborum obcaecati. Beatae dolorum, odit at ut
+            suscipit minima alias.
+          </p>
+        </div>
+
+        <a href="#">
+          <div class="purchase">Beli</div>
+        </a>
+      </div>
+
+      <div class="card">
+        <h3 class="card-title">Nasi Goreng</h3>
+        <div class="card-image">
+          <img src="images/nasgor.jpg" alt="Rawon" />
+        </div>
+        <div class="card-description">
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi ab
+            corporis illo distinctio veniam assumenda accusamus, nihil, deserunt
+            facilis minima, laborum obcaecati. Beatae dolorum, odit at ut
+            suscipit minima alias.
+          </p>
+        </div>
+
+        <a href="#">
+          <div class="purchase">Beli</div>
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
